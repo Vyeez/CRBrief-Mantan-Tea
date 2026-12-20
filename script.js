@@ -1,11 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Print / Export PDF Button
-  const printBtn = document.getElementById('btnPrintPdf');
-  if (printBtn) {
-    printBtn.addEventListener('click', () => window.print());
-  }
-
-  // 2. Copy HEX Color Swatches
+  // 1. Copy HEX Color Swatches
   document.querySelectorAll('.swatch-card[data-hex]').forEach((card) => {
     card.addEventListener('click', async () => {
       const hex = card.getAttribute('data-hex');
